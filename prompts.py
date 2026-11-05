@@ -27,7 +27,7 @@ def help_type_prompt(text: str, language: str) -> str:
         "- Instrumental: operational request for tangible assistance.\n"
         "- Psychological: explicitly or clearly seeks emotional or psychological support.\n"
         "- Non-help: general information or commentary, distress expression without support-seeking, or support/solidarity directed to others.\n\n"
-        "Instruction: Base the decision on communicative intent only.\n"
+        "Instruction: Base decision on communicative intent only.\n"
         "Output: one label (Instrumental, Psychological, or Non-help)."
     )
 
